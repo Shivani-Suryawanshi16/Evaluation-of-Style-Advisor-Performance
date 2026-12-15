@@ -1,3 +1,26 @@
+
+
+---
+
+## 1. Project Overview & Objectives
+![Title Slide](title-slide.png)
+![Introduction and Objectives](introduction-objectives.png)
+
+## 2. Performance Grading & Pivot Table Analysis
+![Performance Grading Table](performance-grading-table.png)
+![Pivot Table Analysis](pivot-table-analysis.png)
+![High Performer Analysis](high-performer-analysis.png)
+
+## 3. Regional Visualizations & Trends
+![Visualizations Dashboard](visualizations-dashboard.png)
+![Trends Observed Over Time](trends-observed.png)
+
+## 4. Recommendations & Conclusion
+![Recommendations](recommendations.png%20.png)
+![Final Thoughts](final-thoughts.png)
+![Conclusion](conclusion.png)
+
+---
 # Evaluation of Style Advisor Performance
 
 ### Executive Summary
